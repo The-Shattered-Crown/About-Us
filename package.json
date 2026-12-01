@@ -3,10 +3,13 @@
   "private": true,
   "source": "src/main/index.html",
   "scripts": {
-    "dev": "bunx --silent live-server src --open=main/index.html",
-    "package": "bunx parcel build --public-url . --no-source-maps"
+    "dev": "bun --silent live-server src --open=main/index.html",
+    "package": "bunx parcel build --public-url . --no-source-maps",
+    "lint": "biome lint src",
+    "fmt": "biome format src --write"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
     "live-server": "^1.2.2"
   }
 }

@@ -17,8 +17,10 @@
     url("../fonts/medievalsharp-latin-400-normal.woff2") format("woff2"),
     url("../fonts/medievalsharp-latin-400-normal.woff") format("woff");
 }
-
 html {
+  transition:
+    background-color 200ms ease-in-out,
+    color 200s ease-in-out;
   background: floralwhite;
 }
 html,
