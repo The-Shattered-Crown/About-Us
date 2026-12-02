@@ -22,7 +22,6 @@ jobs:
       - name: Build and Copy Assets
         run: |
           bun run package
-          bun fmt
           echo "${{ secrets.INDEX }}" > "dist/${{ secrets.INDEX }}.txt"
 
       - name: Upload Artifact

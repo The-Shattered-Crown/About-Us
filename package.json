@@ -5,8 +5,8 @@
   "scripts": {
     "dev": "bun --silent live-server src --open=main/index.html",
     "package": "bunx parcel build --public-url . --no-source-maps",
-    "lint": "biome lint src",
-    "fmt": "biome format src --write"
+    "check": "biome check --write",
+    "lint": "biome lint src"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
