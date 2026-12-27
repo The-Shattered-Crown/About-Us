@@ -18,24 +18,25 @@
     url("../fonts/medievalsharp-latin-400-normal.woff") format("woff");
 }
 html {
-  transition:
-    background-color 200ms ease-in-out,
-    color 200s ease-in-out;
   background: floralwhite;
+  color: grey;
+  overflow-x: hidden;
+  text-align: center;
+  transition-property: background-color, color, filter;
+  transition-duration: 200ms;
+  transition-timing-function: ease-in-out;
 }
 html,
 body {
   /*if you change grid to flex I will explode*/
   /*changing grid to flex causes spontaneous combustion*/
-  /*multiple programmer have quit because of this*/
   /*this has wasted several hours of programmer time*/
+  /*multiple programmer have quit because of this*/
+  /*people have DIED because of this*/
   display: grid;
+  place-items: center;
   min-height: 100dvh;
   min-width: 100dvw;
-  place-items: center;
-  text-align: center;
-  color: grey;
-  overflow-x: hidden;
 }
 p {
   font-family: "Cinzel", serif;
