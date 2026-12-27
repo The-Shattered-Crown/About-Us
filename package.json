@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "bun --silent live-server src --open=main/index.html",
     "package": "bunx parcel build --public-url . --no-source-maps",
-    "check": "biome check --write",
+    "fmt": "biome check --write",
     "lint": "biome lint src"
   },
   "devDependencies": {

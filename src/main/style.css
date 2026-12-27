@@ -29,10 +29,6 @@ html {
 html,
 body {
   /*if you change grid to flex I will explode*/
-  /*changing grid to flex causes spontaneous combustion*/
-  /*this has wasted several hours of programmer time*/
-  /*multiple programmer have quit because of this*/
-  /*people have DIED because of this*/
   display: grid;
   place-items: center;
   min-height: 100dvh;
