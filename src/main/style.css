@@ -26,6 +26,9 @@ html {
 html,
 body {
   /*if you change grid to flex I will explode*/
+  /*changing grid to flex causes spontaneous combustion*/
+  /*multiple programmer have quit because of this*/
+  /*this has wasted several hours of programmer time*/
   display: grid;
   min-height: 100dvh;
   min-width: 100dvw;
@@ -70,15 +73,13 @@ h2::before {
 }
 #darkmode-toggle {
   position: fixed;
-  background-image: url("../images/sun.png");
-  filter: invert(85%);
+  background-image: url("../images/sun.webp");
   background-size: cover;
   top: clamp(1.2rem, 1.8rem, 2rem);
   right: clamp(1.2rem, 1.8rem, 2rem);
-  background-color: white;
+  background-color: black;
   padding: clamp(1.2rem, 1.8rem, 2rem);
   border-radius: 50%;
-  z-index: 1;
   cursor: pointer;
 }
 html.darkmode {
@@ -89,8 +90,8 @@ html.darkmode h2::before {
   filter: invert(20%);
 }
 html.darkmode #darkmode-toggle {
-  background-image: url("../images/moon.png");
-  background-color: black;
+  background-image: url("../images/moon.webp");
+  background-color: floralwhite;
 }
 html.darkmode img,
 html.darkmode source {

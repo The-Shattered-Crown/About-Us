@@ -9,7 +9,7 @@
     "lint": "biome lint src"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.12",
     "live-server": "^1.2.2"
   }
 }
